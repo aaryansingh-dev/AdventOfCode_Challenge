@@ -5,6 +5,7 @@ def countSafe(input):
     count = 0
     for report in input:
         if len(report) < 2:
+            count += 1
             continue
         if report[0] < report[1]:
             count += isIncreasingSafe(report, 3)
